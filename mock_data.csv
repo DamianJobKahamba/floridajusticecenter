@@ -1,0 +1,481 @@
+record_id,period,county,case_type,referral,docs_ready,days_to_filing,age,completed_6m
+1,May 2025,Miami-Dade,Record sealing,Self,29,19,39,0
+2,Mar 2025,Miami-Dade,Expungement,Community partner,61,1,52,1
+3,Jul 2026,Miami-Dade,Record sealing,Self,69,20,56,1
+4,Sep 2026,Palm Beach,Rights restoration,Court,39,35,23,1
+5,Apr 2026,Miami-Dade,Expungement,Court,94,21,35,0
+6,Aug 2026,Miami-Dade,Expungement,Self,38,22,25,0
+7,Jul 2026,Miami-Dade,Expungement,Court,100,37,46,1
+8,Jan 2025,Broward,Record sealing,Self,46,9,48,0
+9,Dec 2025,Miami-Dade,Record sealing,Self,42,10,39,1
+10,Feb 2025,Miami-Dade,Expungement,Self,98,25,52,1
+11,Mar 2025,Broward,Rights restoration,Community partner,51,53,54,0
+12,Dec 2025,Other,Record sealing,Self,2,36,29,0
+13,Jan 2026,Broward,Record sealing,Self,45,1,52,1
+14,Aug 2026,Broward,Record sealing,Court,72,21,45,1
+15,Jan 2026,Miami-Dade,Expungement,Self,50,36,54,1
+16,Jul 2025,Broward,Record sealing,Court,73,26,32,1
+17,Dec 2026,Palm Beach,Rights restoration,Self,18,21,46,1
+18,Aug 2025,Broward,Rights restoration,Court,11,34,34,0
+19,Jun 2026,Miami-Dade,Record sealing,Community partner,32,15,21,1
+20,Jun 2026,Broward,Rights restoration,Court,59,25,18,1
+21,Apr 2025,Palm Beach,Record sealing,Self,69,35,58,1
+22,Feb 2025,Broward,Record sealing,Court,28,28,22,0
+23,Mar 2025,Palm Beach,Expungement,Court,45,63,41,0
+24,Aug 2026,Broward,Record sealing,Community partner,50,30,42,1
+25,Dec 2026,Broward,Expungement,Community partner,42,13,51,1
+26,Dec 2026,Miami-Dade,Expungement,Community partner,36,32,44,0
+27,Jul 2026,Other,Expungement,Court,66,1,49,1
+28,Aug 2026,Other,Expungement,Community partner,44,1,38,1
+29,Jun 2025,Other,Expungement,Community partner,18,21,31,0
+30,Dec 2026,Broward,Record sealing,Self,1,20,41,0
+31,Nov 2026,Broward,Record sealing,Self,58,16,30,1
+32,Jan 2026,Broward,Expungement,Self,41,43,45,1
+33,Oct 2025,Miami-Dade,Record sealing,Community partner,100,60,31,1
+34,May 2025,Broward,Record sealing,Self,81,36,47,1
+35,Aug 2026,Miami-Dade,Record sealing,Court,42,66,18,1
+36,Aug 2026,Other,Expungement,Community partner,86,39,49,1
+37,Aug 2026,Palm Beach,Expungement,Court,9,38,32,0
+38,Dec 2026,Broward,Expungement,Community partner,58,18,40,1
+39,Mar 2026,Broward,Record sealing,Community partner,60,40,38,1
+40,Jul 2026,Broward,Rights restoration,Community partner,46,4,47,1
+41,Sep 2026,Miami-Dade,Expungement,Court,90,2,35,1
+42,Mar 2025,Other,Expungement,Community partner,63,52,18,0
+43,Aug 2026,Broward,Expungement,Self,34,37,34,0
+44,Aug 2025,Broward,Expungement,Court,87,49,46,1
+45,Jan 2025,Miami-Dade,Expungement,Self,67,23,42,0
+46,Jun 2025,Miami-Dade,Record sealing,Court,66,33,32,1
+47,Sep 2025,Broward,Expungement,Self,29,38,21,0
+48,Jul 2026,Miami-Dade,Expungement,Self,48,60,41,0
+49,Dec 2025,Miami-Dade,Record sealing,Community partner,79,27,30,1
+50,May 2025,Palm Beach,Expungement,Self,66,42,54,0
+51,Jan 2026,Broward,Record sealing,Court,100,17,57,1
+52,Jan 2025,Miami-Dade,Expungement,Court,38,34,51,1
+53,Apr 2026,Other,Record sealing,Community partner,0,23,32,0
+54,Dec 2025,Broward,Expungement,Community partner,54,30,34,0
+55,Jul 2025,Palm Beach,Record sealing,Court,44,58,34,1
+56,Dec 2025,Other,Rights restoration,Court,62,36,47,1
+57,Mar 2025,Palm Beach,Record sealing,Self,47,40,46,0
+58,Dec 2025,Broward,Record sealing,Self,15,30,42,0
+59,Aug 2026,Miami-Dade,Expungement,Self,100,21,47,0
+60,Feb 2026,Broward,Record sealing,Court,39,14,20,1
+61,Apr 2025,Broward,Expungement,Community partner,37,16,36,0
+62,May 2026,Other,Rights restoration,Self,77,23,19,1
+63,Sep 2026,Miami-Dade,Record sealing,Self,0,55,46,0
+64,Feb 2026,Broward,Rights restoration,Self,37,36,61,1
+65,Feb 2025,Broward,Rights restoration,Court,71,5,51,1
+66,Oct 2025,Broward,Rights restoration,Court,46,15,58,1
+67,Aug 2025,Miami-Dade,Expungement,Court,42,26,30,1
+68,Jan 2025,Miami-Dade,Expungement,Court,22,6,36,1
+69,Nov 2026,Miami-Dade,Rights restoration,Self,78,38,45,1
+70,Jun 2026,Miami-Dade,Rights restoration,Community partner,43,1,37,1
+71,Oct 2025,Palm Beach,Expungement,Self,28,29,40,1
+72,Jul 2025,Other,Expungement,Self,51,22,50,0
+73,Feb 2025,Miami-Dade,Expungement,Self,26,39,18,0
+74,Mar 2025,Broward,Expungement,Self,88,18,39,1
+75,Feb 2025,Palm Beach,Record sealing,Self,4,15,31,0
+76,Jul 2026,Broward,Rights restoration,Court,50,15,45,1
+77,Apr 2026,Broward,Rights restoration,Self,74,36,47,1
+78,May 2025,Other,Record sealing,Court,39,36,35,0
+79,Feb 2026,Broward,Record sealing,Court,98,73,49,0
+80,Oct 2026,Broward,Record sealing,Self,92,31,52,0
+81,Feb 2025,Miami-Dade,Expungement,Self,41,26,22,0
+82,Sep 2025,Other,Record sealing,Court,100,43,38,1
+83,Dec 2026,Broward,Record sealing,Self,72,76,18,1
+84,Nov 2026,Broward,Record sealing,Court,54,16,49,1
+85,Jul 2025,Palm Beach,Expungement,Self,47,40,45,0
+86,Dec 2026,Other,Record sealing,Community partner,52,20,50,1
+87,Oct 2025,Miami-Dade,Rights restoration,Self,88,1,49,1
+88,Dec 2026,Broward,Expungement,Community partner,50,50,29,0
+89,Sep 2025,Miami-Dade,Expungement,Court,97,15,26,1
+90,Aug 2026,Miami-Dade,Rights restoration,Court,81,37,31,1
+91,Nov 2025,Miami-Dade,Expungement,Self,39,28,31,0
+92,Jul 2025,Other,Record sealing,Self,79,94,41,0
+93,Dec 2026,Broward,Record sealing,Court,51,15,49,0
+94,Jun 2026,Broward,Rights restoration,Community partner,77,1,31,0
+95,Aug 2025,Miami-Dade,Expungement,Community partner,48,62,21,0
+96,Jan 2026,Palm Beach,Record sealing,Court,83,25,49,1
+97,Nov 2025,Miami-Dade,Record sealing,Community partner,47,25,31,1
+98,May 2026,Miami-Dade,Record sealing,Self,42,26,37,1
+99,Dec 2025,Miami-Dade,Record sealing,Community partner,58,11,35,1
+100,Sep 2025,Miami-Dade,Record sealing,Court,45,35,47,0
+101,Apr 2025,Broward,Record sealing,Self,30,12,30,0
+102,Feb 2026,Miami-Dade,Record sealing,Court,40,41,43,0
+103,Nov 2026,Broward,Record sealing,Court,25,1,48,1
+104,Dec 2025,Other,Record sealing,Self,25,41,40,1
+105,Feb 2026,Miami-Dade,Expungement,Self,62,13,40,0
+106,Oct 2025,Other,Rights restoration,Community partner,57,1,57,1
+107,Feb 2026,Miami-Dade,Record sealing,Court,40,62,39,0
+108,Oct 2025,Miami-Dade,Record sealing,Self,25,24,18,1
+109,Jun 2026,Broward,Record sealing,Self,50,26,34,1
+110,May 2026,Miami-Dade,Record sealing,Court,48,37,41,0
+111,Feb 2025,Broward,Expungement,Community partner,53,37,44,1
+112,Sep 2025,Broward,Rights restoration,Community partner,59,24,34,1
+113,Dec 2025,Palm Beach,Record sealing,Court,77,22,51,1
+114,Dec 2025,Broward,Record sealing,Self,79,25,20,0
+115,Nov 2025,Other,Record sealing,Court,43,24,39,0
+116,Jan 2026,Broward,Record sealing,Court,39,11,44,1
+117,Jan 2025,Miami-Dade,Record sealing,Self,39,5,34,0
+118,May 2025,Broward,Record sealing,Community partner,36,34,30,0
+119,Feb 2026,Miami-Dade,Rights restoration,Self,100,24,33,1
+120,Jun 2026,Broward,Expungement,Self,68,50,29,1
+121,Feb 2026,Miami-Dade,Record sealing,Community partner,11,30,49,0
+122,Jun 2026,Other,Rights restoration,Community partner,67,8,51,1
+123,Jul 2025,Miami-Dade,Record sealing,Self,13,40,46,0
+124,Jul 2026,Palm Beach,Expungement,Self,12,34,35,0
+125,Oct 2026,Miami-Dade,Expungement,Court,77,43,35,0
+126,Jan 2026,Broward,Expungement,Court,94,23,40,1
+127,Feb 2025,Miami-Dade,Expungement,Court,85,71,24,1
+128,Jun 2026,Miami-Dade,Record sealing,Self,34,40,45,0
+129,May 2026,Miami-Dade,Record sealing,Self,75,33,57,0
+130,Feb 2026,Miami-Dade,Rights restoration,Self,36,50,35,1
+131,Mar 2025,Miami-Dade,Record sealing,Community partner,84,25,44,1
+132,Mar 2025,Other,Record sealing,Self,39,25,35,1
+133,May 2026,Miami-Dade,Expungement,Community partner,72,9,51,1
+134,Jun 2025,Miami-Dade,Expungement,Self,66,74,18,0
+135,Jul 2025,Broward,Expungement,Court,50,7,18,1
+136,Jul 2026,Miami-Dade,Expungement,Community partner,73,40,47,1
+137,May 2025,Palm Beach,Rights restoration,Court,63,42,40,1
+138,Mar 2026,Miami-Dade,Expungement,Self,42,29,41,0
+139,Aug 2026,Other,Expungement,Community partner,54,23,48,0
+140,Oct 2026,Broward,Expungement,Court,43,39,38,1
+141,Jun 2026,Broward,Expungement,Court,35,1,27,1
+142,Feb 2025,Miami-Dade,Expungement,Self,48,40,54,0
+143,Oct 2026,Miami-Dade,Record sealing,Self,48,58,27,1
+144,Aug 2026,Broward,Expungement,Court,34,3,41,1
+145,Nov 2026,Miami-Dade,Expungement,Court,8,25,33,1
+146,Dec 2025,Palm Beach,Expungement,Self,52,46,29,0
+147,May 2026,Other,Record sealing,Self,61,1,45,1
+148,Feb 2025,Broward,Record sealing,Self,83,13,34,1
+149,Sep 2026,Broward,Expungement,Community partner,17,54,60,0
+150,Sep 2025,Broward,Expungement,Self,57,57,20,0
+151,May 2026,Other,Record sealing,Court,100,15,44,1
+152,Apr 2026,Other,Record sealing,Self,77,25,31,1
+153,Feb 2026,Palm Beach,Expungement,Community partner,48,24,34,1
+154,Aug 2025,Other,Rights restoration,Self,77,17,37,0
+155,Aug 2026,Broward,Record sealing,Community partner,92,34,38,1
+156,Aug 2026,Broward,Record sealing,Court,55,1,27,1
+157,Apr 2026,Broward,Record sealing,Self,40,43,18,1
+158,Feb 2026,Broward,Record sealing,Community partner,54,42,37,1
+159,Sep 2025,Broward,Rights restoration,Court,72,47,29,1
+160,Sep 2025,Miami-Dade,Expungement,Community partner,26,23,45,0
+161,Dec 2026,Miami-Dade,Record sealing,Court,59,17,39,1
+162,Dec 2026,Broward,Expungement,Community partner,60,7,40,1
+163,Oct 2025,Miami-Dade,Expungement,Community partner,67,68,29,1
+164,Dec 2026,Broward,Expungement,Community partner,79,8,32,1
+165,Nov 2025,Miami-Dade,Record sealing,Community partner,43,75,31,0
+166,Aug 2025,Miami-Dade,Expungement,Court,40,29,39,0
+167,Apr 2025,Broward,Expungement,Court,14,28,36,0
+168,Feb 2026,Broward,Expungement,Court,64,30,19,0
+169,Sep 2025,Broward,Record sealing,Self,55,2,28,1
+170,May 2025,Miami-Dade,Record sealing,Community partner,37,39,48,1
+171,Apr 2025,Other,Expungement,Community partner,29,42,26,1
+172,Feb 2026,Broward,Record sealing,Community partner,0,34,36,1
+173,Nov 2025,Broward,Rights restoration,Self,35,55,33,0
+174,Jan 2026,Miami-Dade,Rights restoration,Self,33,31,31,0
+175,Oct 2026,Other,Record sealing,Court,87,1,18,1
+176,Nov 2025,Miami-Dade,Expungement,Self,45,18,25,0
+177,Aug 2025,Broward,Expungement,Court,37,5,27,0
+178,Aug 2025,Other,Expungement,Court,56,50,42,0
+179,Jul 2025,Broward,Expungement,Self,88,34,46,1
+180,May 2025,Miami-Dade,Expungement,Self,9,64,23,0
+181,Jun 2026,Broward,Expungement,Court,45,35,28,0
+182,Jan 2025,Miami-Dade,Expungement,Self,66,30,32,1
+183,Jun 2025,Other,Rights restoration,Self,22,20,30,0
+184,May 2026,Other,Record sealing,Self,25,49,54,0
+185,Jul 2026,Other,Expungement,Community partner,59,25,44,1
+186,Feb 2026,Miami-Dade,Expungement,Self,38,33,22,1
+187,Jul 2025,Broward,Record sealing,Community partner,90,39,27,1
+188,Dec 2025,Broward,Record sealing,Self,50,45,41,1
+189,Jun 2026,Broward,Rights restoration,Court,69,46,42,0
+190,Jul 2025,Other,Rights restoration,Court,30,9,50,0
+191,Jul 2026,Broward,Rights restoration,Self,22,49,40,0
+192,Nov 2025,Broward,Record sealing,Self,60,13,45,1
+193,Sep 2026,Broward,Expungement,Court,75,20,39,1
+194,Jul 2026,Other,Rights restoration,Court,42,45,33,0
+195,Mar 2025,Miami-Dade,Expungement,Community partner,58,48,18,0
+196,Jun 2026,Miami-Dade,Record sealing,Community partner,100,69,49,0
+197,Mar 2025,Other,Rights restoration,Community partner,87,14,20,1
+198,Oct 2026,Broward,Rights restoration,Community partner,7,46,28,0
+199,Jan 2025,Broward,Record sealing,Court,62,1,33,0
+200,Jun 2025,Miami-Dade,Record sealing,Court,47,57,57,0
+201,Sep 2026,Palm Beach,Rights restoration,Court,96,45,27,1
+202,Mar 2025,Other,Rights restoration,Community partner,36,28,52,1
+203,Jan 2025,Broward,Record sealing,Self,87,38,34,0
+204,Oct 2026,Broward,Record sealing,Court,64,45,33,1
+205,Oct 2026,Broward,Record sealing,Court,79,58,36,1
+206,Jan 2026,Miami-Dade,Rights restoration,Court,79,36,40,1
+207,Dec 2025,Other,Expungement,Community partner,83,58,49,0
+208,Oct 2025,Miami-Dade,Record sealing,Self,49,35,48,0
+209,Sep 2026,Miami-Dade,Expungement,Court,46,34,44,1
+210,Sep 2026,Broward,Record sealing,Court,93,35,45,0
+211,Sep 2026,Miami-Dade,Record sealing,Self,13,17,20,1
+212,Jul 2026,Palm Beach,Expungement,Court,80,79,30,0
+213,Apr 2026,Palm Beach,Rights restoration,Court,55,15,44,0
+214,Jun 2026,Palm Beach,Rights restoration,Self,19,6,41,1
+215,Dec 2025,Broward,Record sealing,Court,67,17,42,0
+216,Jun 2025,Miami-Dade,Expungement,Self,79,46,29,1
+217,Aug 2025,Miami-Dade,Expungement,Community partner,49,42,53,0
+218,Oct 2025,Broward,Record sealing,Self,56,16,44,1
+219,May 2026,Broward,Record sealing,Court,58,50,35,0
+220,Nov 2026,Miami-Dade,Expungement,Court,87,19,48,1
+221,Apr 2025,Other,Record sealing,Community partner,100,39,38,1
+222,Jan 2025,Broward,Record sealing,Self,88,20,52,1
+223,Sep 2025,Broward,Record sealing,Court,59,13,46,0
+224,Jul 2026,Broward,Expungement,Court,80,26,28,1
+225,Dec 2025,Palm Beach,Record sealing,Self,62,23,29,1
+226,Sep 2026,Other,Rights restoration,Self,16,38,58,0
+227,Jun 2026,Broward,Rights restoration,Community partner,41,13,46,1
+228,Jul 2026,Broward,Record sealing,Court,49,1,35,1
+229,Nov 2026,Miami-Dade,Record sealing,Community partner,36,20,31,0
+230,Jun 2026,Broward,Expungement,Community partner,42,71,42,0
+231,Jun 2025,Miami-Dade,Rights restoration,Court,85,21,40,1
+232,Aug 2026,Palm Beach,Expungement,Community partner,63,67,45,0
+233,Jan 2025,Miami-Dade,Record sealing,Self,21,18,50,0
+234,Mar 2025,Miami-Dade,Expungement,Court,49,7,30,0
+235,Dec 2025,Broward,Expungement,Community partner,95,8,18,1
+236,Aug 2025,Broward,Expungement,Community partner,58,58,63,1
+237,Jul 2025,Other,Record sealing,Self,100,57,38,1
+238,Jul 2025,Broward,Record sealing,Self,30,1,40,0
+239,Jan 2025,Broward,Expungement,Community partner,33,34,24,0
+240,Mar 2026,Broward,Expungement,Community partner,77,49,33,1
+241,Nov 2025,Broward,Rights restoration,Self,49,30,19,0
+242,Nov 2025,Broward,Record sealing,Self,45,25,45,0
+243,Aug 2026,Miami-Dade,Expungement,Court,63,5,32,1
+244,Aug 2026,Other,Expungement,Self,73,12,39,1
+245,Sep 2025,Broward,Record sealing,Community partner,57,29,36,1
+246,Apr 2026,Broward,Rights restoration,Community partner,52,1,39,1
+247,Feb 2025,Broward,Expungement,Community partner,84,38,25,1
+248,Sep 2026,Broward,Rights restoration,Self,25,11,18,1
+249,Oct 2026,Miami-Dade,Record sealing,Court,74,39,42,0
+250,Jan 2026,Miami-Dade,Record sealing,Community partner,56,52,29,0
+251,Dec 2026,Broward,Record sealing,Court,77,47,22,1
+252,Aug 2025,Palm Beach,Record sealing,Court,28,12,42,0
+253,Apr 2026,Other,Expungement,Community partner,63,12,50,1
+254,Apr 2025,Miami-Dade,Expungement,Community partner,25,27,49,0
+255,Aug 2025,Other,Rights restoration,Community partner,73,18,23,1
+256,Jan 2025,Broward,Expungement,Court,51,18,36,0
+257,Jan 2025,Other,Record sealing,Community partner,79,31,52,1
+258,Oct 2025,Broward,Rights restoration,Court,92,14,26,0
+259,Oct 2025,Broward,Record sealing,Self,44,46,45,0
+260,Nov 2025,Other,Expungement,Community partner,58,43,40,0
+261,Apr 2026,Broward,Rights restoration,Community partner,76,60,37,0
+262,Sep 2026,Broward,Expungement,Self,40,1,46,1
+263,Aug 2026,Broward,Record sealing,Court,48,49,54,1
+264,Aug 2026,Broward,Record sealing,Community partner,78,53,42,1
+265,Aug 2025,Other,Record sealing,Court,35,28,42,0
+266,Jul 2026,Miami-Dade,Rights restoration,Court,45,34,39,0
+267,Jan 2025,Broward,Record sealing,Court,68,58,32,1
+268,Jul 2025,Other,Record sealing,Self,46,1,44,0
+269,Sep 2026,Palm Beach,Expungement,Court,56,1,57,1
+270,Nov 2025,Broward,Rights restoration,Community partner,40,7,18,0
+271,Jan 2026,Miami-Dade,Rights restoration,Self,14,15,55,1
+272,Mar 2026,Miami-Dade,Expungement,Court,58,35,52,1
+273,Aug 2025,Miami-Dade,Record sealing,Court,41,48,52,0
+274,Sep 2026,Palm Beach,Expungement,Community partner,76,10,46,1
+275,May 2026,Miami-Dade,Expungement,Community partner,100,43,31,1
+276,Jul 2025,Broward,Rights restoration,Court,63,23,28,1
+277,Jul 2025,Broward,Rights restoration,Community partner,94,33,49,1
+278,Sep 2026,Miami-Dade,Record sealing,Court,67,57,27,1
+279,Oct 2026,Palm Beach,Expungement,Community partner,41,1,36,1
+280,Sep 2025,Broward,Record sealing,Self,22,36,33,0
+281,Dec 2025,Palm Beach,Expungement,Self,100,1,18,1
+282,Aug 2026,Other,Rights restoration,Court,51,29,55,1
+283,Jan 2025,Broward,Record sealing,Community partner,61,38,27,1
+284,Apr 2026,Miami-Dade,Record sealing,Self,77,53,42,0
+285,Apr 2025,Other,Record sealing,Court,43,25,31,1
+286,Mar 2026,Broward,Record sealing,Community partner,59,46,18,1
+287,Apr 2025,Other,Expungement,Self,68,14,51,1
+288,Oct 2025,Miami-Dade,Record sealing,Court,54,8,37,1
+289,Aug 2025,Palm Beach,Expungement,Self,71,18,22,1
+290,Apr 2025,Palm Beach,Expungement,Community partner,7,37,34,1
+291,Jan 2025,Miami-Dade,Record sealing,Community partner,73,20,46,1
+292,Feb 2025,Broward,Record sealing,Community partner,54,59,44,0
+293,Nov 2025,Broward,Record sealing,Community partner,57,14,25,1
+294,Aug 2026,Palm Beach,Rights restoration,Community partner,94,39,24,1
+295,Mar 2026,Broward,Record sealing,Court,79,37,52,0
+296,Jan 2025,Other,Rights restoration,Community partner,25,18,24,1
+297,Jan 2025,Broward,Expungement,Self,17,11,30,1
+298,May 2026,Broward,Record sealing,Court,31,37,38,1
+299,Mar 2025,Other,Expungement,Court,49,28,35,1
+300,Aug 2025,Miami-Dade,Expungement,Self,100,28,41,1
+301,May 2026,Miami-Dade,Record sealing,Court,31,26,46,0
+302,Jul 2026,Broward,Record sealing,Self,15,37,39,1
+303,Jul 2026,Miami-Dade,Rights restoration,Community partner,49,78,30,0
+304,Jul 2025,Broward,Record sealing,Community partner,28,36,49,0
+305,Feb 2025,Other,Record sealing,Self,43,65,49,1
+306,Dec 2026,Broward,Expungement,Community partner,51,17,28,1
+307,Aug 2026,Miami-Dade,Rights restoration,Self,96,45,41,1
+308,Oct 2025,Miami-Dade,Record sealing,Self,90,24,50,1
+309,Mar 2026,Broward,Record sealing,Self,62,44,53,0
+310,Aug 2026,Broward,Rights restoration,Self,100,38,18,1
+311,Jan 2025,Broward,Rights restoration,Self,73,1,44,1
+312,Aug 2025,Broward,Record sealing,Self,71,39,24,1
+313,May 2026,Broward,Expungement,Court,64,27,35,0
+314,Aug 2025,Broward,Expungement,Self,65,23,42,1
+315,Sep 2026,Other,Record sealing,Self,36,18,53,1
+316,Jan 2026,Broward,Expungement,Community partner,66,41,40,1
+317,Aug 2026,Other,Record sealing,Court,73,20,36,0
+318,Apr 2026,Broward,Expungement,Self,65,75,43,1
+319,Nov 2025,Miami-Dade,Record sealing,Court,26,54,37,0
+320,Oct 2025,Other,Record sealing,Community partner,100,47,47,1
+321,Dec 2026,Other,Expungement,Community partner,0,23,38,0
+322,Apr 2025,Broward,Expungement,Self,54,42,25,1
+323,Jan 2026,Miami-Dade,Expungement,Community partner,88,25,31,0
+324,Mar 2025,Miami-Dade,Expungement,Community partner,57,20,50,0
+325,May 2026,Miami-Dade,Expungement,Self,70,25,42,0
+326,Jul 2026,Broward,Rights restoration,Community partner,60,53,37,0
+327,Feb 2025,Broward,Rights restoration,Community partner,46,31,37,0
+328,Apr 2026,Broward,Record sealing,Self,54,41,18,0
+329,Dec 2025,Miami-Dade,Expungement,Court,38,13,32,1
+330,Feb 2026,Miami-Dade,Expungement,Community partner,88,9,48,1
+331,Sep 2025,Broward,Record sealing,Self,51,25,38,1
+332,Nov 2025,Palm Beach,Record sealing,Self,51,1,46,1
+333,Jun 2025,Miami-Dade,Expungement,Community partner,52,48,42,1
+334,Aug 2026,Miami-Dade,Rights restoration,Community partner,66,39,18,0
+335,Sep 2025,Palm Beach,Expungement,Self,60,1,49,0
+336,Feb 2025,Miami-Dade,Expungement,Community partner,66,41,42,1
+337,May 2025,Broward,Record sealing,Community partner,47,38,47,1
+338,Jun 2025,Broward,Record sealing,Self,98,23,36,1
+339,Apr 2026,Miami-Dade,Record sealing,Community partner,51,16,20,0
+340,May 2025,Broward,Expungement,Court,55,16,38,1
+341,Sep 2026,Broward,Record sealing,Self,56,33,57,1
+342,Jul 2025,Palm Beach,Expungement,Self,99,42,32,1
+343,Feb 2026,Miami-Dade,Rights restoration,Self,45,16,35,1
+344,Nov 2025,Broward,Expungement,Self,48,29,37,0
+345,Apr 2025,Miami-Dade,Expungement,Court,5,66,33,0
+346,Jan 2026,Miami-Dade,Expungement,Court,23,10,33,1
+347,Nov 2026,Palm Beach,Record sealing,Court,31,63,37,1
+348,Jan 2026,Broward,Expungement,Self,44,21,33,0
+349,Jan 2026,Broward,Record sealing,Court,31,51,41,1
+350,Jun 2026,Broward,Expungement,Self,100,32,19,1
+351,Sep 2026,Broward,Record sealing,Self,70,28,36,1
+352,Aug 2026,Palm Beach,Expungement,Self,36,19,52,1
+353,Feb 2026,Other,Record sealing,Community partner,76,9,39,1
+354,May 2026,Broward,Expungement,Self,64,60,18,1
+355,Jun 2025,Miami-Dade,Expungement,Court,84,64,48,1
+356,Oct 2026,Broward,Expungement,Court,2,31,52,0
+357,Jul 2026,Broward,Expungement,Self,100,27,57,1
+358,Jun 2026,Miami-Dade,Rights restoration,Community partner,2,38,43,0
+359,Jul 2026,Miami-Dade,Expungement,Self,42,21,46,0
+360,Nov 2025,Broward,Rights restoration,Community partner,90,30,56,1
+361,May 2026,Other,Expungement,Community partner,30,1,51,1
+362,Feb 2026,Broward,Record sealing,Court,89,9,48,1
+363,Jun 2025,Broward,Expungement,Community partner,31,52,24,1
+364,Dec 2026,Other,Record sealing,Community partner,48,31,46,0
+365,Jan 2026,Miami-Dade,Expungement,Court,33,7,19,0
+366,Jun 2025,Broward,Record sealing,Court,47,12,20,1
+367,Jul 2025,Miami-Dade,Record sealing,Community partner,100,57,63,1
+368,Nov 2026,Other,Record sealing,Community partner,27,17,56,1
+369,Jun 2026,Broward,Expungement,Community partner,22,8,49,0
+370,Feb 2025,Broward,Expungement,Community partner,55,59,19,1
+371,Jun 2025,Palm Beach,Rights restoration,Self,53,21,48,1
+372,Jun 2025,Other,Record sealing,Court,79,51,18,0
+373,Apr 2025,Miami-Dade,Rights restoration,Court,62,26,65,1
+374,Jun 2025,Broward,Rights restoration,Court,28,59,33,0
+375,Nov 2025,Other,Record sealing,Court,13,8,30,0
+376,Jul 2025,Miami-Dade,Expungement,Community partner,75,33,33,1
+377,Mar 2025,Broward,Expungement,Court,50,24,42,1
+378,Jun 2025,Broward,Record sealing,Self,75,25,32,1
+379,Jul 2026,Broward,Expungement,Community partner,100,66,45,1
+380,Jan 2026,Broward,Record sealing,Self,52,38,40,0
+381,Jul 2026,Miami-Dade,Record sealing,Court,93,15,22,1
+382,Dec 2025,Miami-Dade,Record sealing,Community partner,90,45,35,1
+383,Dec 2025,Broward,Expungement,Self,20,43,29,0
+384,Jun 2025,Palm Beach,Rights restoration,Community partner,67,69,37,0
+385,Sep 2025,Other,Expungement,Self,77,9,31,0
+386,Apr 2025,Miami-Dade,Expungement,Community partner,73,50,18,1
+387,Feb 2025,Broward,Record sealing,Community partner,63,16,35,1
+388,May 2025,Palm Beach,Expungement,Self,77,19,30,0
+389,Jul 2025,Miami-Dade,Record sealing,Self,53,10,40,1
+390,Oct 2025,Palm Beach,Expungement,Court,32,12,45,0
+391,May 2025,Miami-Dade,Record sealing,Self,66,1,35,1
+392,Apr 2026,Miami-Dade,Expungement,Court,23,30,47,0
+393,Oct 2025,Miami-Dade,Expungement,Community partner,53,56,37,1
+394,Apr 2026,Miami-Dade,Expungement,Court,37,32,43,0
+395,Jul 2026,Miami-Dade,Record sealing,Self,76,18,20,1
+396,Dec 2026,Broward,Record sealing,Self,60,19,22,0
+397,May 2025,Broward,Expungement,Self,79,33,43,1
+398,Dec 2026,Other,Record sealing,Community partner,56,27,43,1
+399,Jun 2026,Other,Record sealing,Community partner,54,64,41,1
+400,Dec 2025,Other,Record sealing,Self,93,28,72,1
+401,Oct 2025,Broward,Expungement,Self,83,32,21,0
+402,Dec 2025,Miami-Dade,Expungement,Community partner,15,8,50,0
+403,Mar 2025,Broward,Expungement,Community partner,42,77,54,0
+404,Sep 2025,Broward,Record sealing,Court,19,24,26,0
+405,Apr 2026,Broward,Record sealing,Self,28,48,52,1
+406,Sep 2026,Palm Beach,Record sealing,Self,18,59,38,0
+407,Sep 2025,Broward,Expungement,Self,39,29,30,1
+408,Jun 2025,Broward,Expungement,Court,58,47,30,1
+409,Jan 2025,Other,Record sealing,Community partner,40,2,18,1
+410,Aug 2025,Broward,Record sealing,Self,64,4,54,1
+411,Jun 2025,Miami-Dade,Record sealing,Self,12,14,52,0
+412,Jun 2025,Miami-Dade,Rights restoration,Self,57,12,41,0
+413,Jan 2026,Miami-Dade,Expungement,Court,27,11,40,0
+414,Oct 2025,Broward,Expungement,Community partner,33,14,23,1
+415,Jul 2025,Broward,Expungement,Self,86,64,47,0
+416,Jan 2025,Palm Beach,Expungement,Self,50,15,51,1
+417,Mar 2025,Other,Record sealing,Court,99,50,28,1
+418,Feb 2026,Broward,Expungement,Community partner,31,34,26,1
+419,Feb 2025,Broward,Record sealing,Community partner,55,31,21,1
+420,Mar 2026,Miami-Dade,Record sealing,Self,80,24,51,1
+421,Oct 2025,Other,Rights restoration,Self,62,3,66,1
+422,Apr 2025,Broward,Record sealing,Community partner,60,30,52,1
+423,Jan 2026,Broward,Expungement,Self,74,1,35,1
+424,Nov 2026,Miami-Dade,Expungement,Court,2,59,48,0
+425,Oct 2026,Miami-Dade,Rights restoration,Community partner,57,44,46,1
+426,Jul 2026,Miami-Dade,Record sealing,Self,36,41,34,0
+427,Jun 2025,Broward,Expungement,Court,96,48,32,1
+428,Oct 2025,Broward,Record sealing,Court,41,4,55,1
+429,Feb 2025,Broward,Record sealing,Self,58,46,52,1
+430,Jul 2026,Miami-Dade,Record sealing,Community partner,56,41,30,1
+431,Jan 2026,Other,Expungement,Self,70,67,41,0
+432,Jul 2025,Broward,Record sealing,Community partner,81,13,32,0
+433,Jan 2025,Miami-Dade,Rights restoration,Self,51,3,31,0
+434,Apr 2026,Miami-Dade,Expungement,Court,28,18,68,1
+435,Jan 2025,Broward,Record sealing,Court,42,7,31,1
+436,Nov 2025,Miami-Dade,Expungement,Community partner,49,49,31,0
+437,Aug 2025,Palm Beach,Record sealing,Court,76,22,41,1
+438,May 2026,Broward,Record sealing,Community partner,60,56,47,1
+439,Apr 2025,Palm Beach,Expungement,Community partner,54,24,53,1
+440,Mar 2025,Broward,Rights restoration,Community partner,100,23,48,1
+441,Sep 2026,Broward,Record sealing,Self,34,42,36,0
+442,Mar 2025,Other,Record sealing,Self,13,42,55,1
+443,Nov 2025,Other,Rights restoration,Community partner,74,11,56,1
+444,Apr 2025,Miami-Dade,Expungement,Community partner,35,15,28,1
+445,Mar 2026,Miami-Dade,Record sealing,Community partner,75,39,34,1
+446,May 2025,Miami-Dade,Record sealing,Court,44,33,21,0
+447,Apr 2025,Broward,Expungement,Self,100,30,47,0
+448,Oct 2025,Palm Beach,Expungement,Court,76,64,36,1
+449,Aug 2026,Broward,Expungement,Self,42,50,43,0
+450,Jul 2025,Broward,Record sealing,Court,0,24,61,0
+451,Aug 2025,Miami-Dade,Record sealing,Self,72,49,54,0
+452,May 2025,Palm Beach,Expungement,Court,2,22,29,1
+453,Jan 2025,Miami-Dade,Expungement,Self,100,13,45,1
+454,Nov 2025,Broward,Expungement,Court,57,1,28,1
+455,Jan 2025,Miami-Dade,Expungement,Community partner,42,38,29,0
+456,Mar 2025,Other,Expungement,Self,51,50,27,0
+457,Dec 2025,Miami-Dade,Record sealing,Community partner,45,45,36,1
+458,Feb 2026,Miami-Dade,Expungement,Self,25,52,35,0
+459,Feb 2026,Miami-Dade,Expungement,Self,47,13,55,0
+460,Oct 2025,Miami-Dade,Rights restoration,Court,66,1,42,1
+461,Oct 2025,Broward,Expungement,Self,70,66,40,0
+462,Jan 2025,Other,Rights restoration,Self,79,48,38,1
+463,May 2025,Miami-Dade,Expungement,Community partner,14,22,54,0
+464,Feb 2026,Broward,Record sealing,Self,61,33,33,0
+465,Jun 2026,Other,Rights restoration,Self,71,52,36,0
+466,Aug 2026,Broward,Rights restoration,Self,59,37,42,0
+467,Sep 2026,Broward,Record sealing,Community partner,78,36,31,1
+468,Oct 2025,Miami-Dade,Record sealing,Community partner,65,17,24,1
+469,Sep 2025,Broward,Record sealing,Self,49,52,36,0
+470,Feb 2026,Broward,Record sealing,Self,57,13,41,0
+471,Nov 2026,Miami-Dade,Expungement,Community partner,47,1,54,0
+472,Aug 2026,Palm Beach,Expungement,Court,65,56,36,1
+473,Feb 2025,Broward,Expungement,Self,46,23,23,1
+474,Mar 2025,Broward,Record sealing,Community partner,71,16,19,1
+475,Dec 2025,Other,Record sealing,Self,15,14,48,0
+476,Apr 2025,Miami-Dade,Expungement,Court,61,24,32,0
+477,Aug 2025,Broward,Record sealing,Self,84,7,22,1
+478,Nov 2026,Miami-Dade,Record sealing,Self,53,68,45,0
+479,Oct 2025,Miami-Dade,Expungement,Court,86,17,41,1
+480,May 2026,Broward,Expungement,Court,25,28,62,1
